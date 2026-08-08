@@ -1,0 +1,30 @@
+### Testando a url raiz
+
+GET http://localhost:8080/
+
+###
+### cadastrando um produto
+POST http://localhost:8080/produtos
+Content-type: application/json
+
+{
+  "nome": "Teclado",
+  "preco": 100
+}
+
+###
+### alterando um produto
+PUT http://localhost:8080/produtos/1
+Content-Type: application/json
+
+{
+  "nome": "Teclado Slim"
+}
+
+###
+### excluindo um produto
+DELETE http://localhost:8080/produtos/1
+
+###
+### listando os produtos
+GET http://localhost:8080/produtos
